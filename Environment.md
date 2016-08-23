@@ -3,3 +3,5 @@ The environments are designed to be static so they can be used as a proper bench
 
 Gym relevant links:
 @ppaquette also has super Mario in a personal repo compatible with gym that has more envs coming from the one rom which may also help: https://github.com/ppaquette/gym-envs/tree/master/super_mario
+
+https://github.com/openai/gym/blob/master/gym/envs/registration.py
