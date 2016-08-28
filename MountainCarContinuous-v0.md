@@ -22,9 +22,10 @@ On top of this second hill, the car cannot go further than a position equal to -
 
 This environment corresponds to the continuous version of the mountain car environment described in Andrew Moore's PhD thesis (apart from the reward function).
 
-Such a continuous version has been used in several research papers (TODO: provide a list).
+Such a continuous version has been used in several research papers, e.g.:  
+http://image.diku.dk/igel/paper/VMRLMAttNMCP.pdf
 
-Recently, it has been used to compare DDPG to CMA-ES in this paper:
+Recently, it has been used to compare DDPG to CMA-ES in this paper:  
 http://arxiv.org/abs/1606.09152
 
 ### Environment
