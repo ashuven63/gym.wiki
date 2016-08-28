@@ -25,14 +25,21 @@ This environment corresponds to the continuous version of the mountain car envir
 ## Observation
 
 Type: Box(2)
-Num 	Observation 	Min 	Max
+
+Num | Observation | Min | Max
+
+-------------------------------
+
 0 	Car Position 	-1.0 	1.0
+
 1 	Car Velocity 	-1.0 	1.0
 
 ## Actions
 
 Type: Box(1)
+
 Num 	Action
+
 0 	Push car to the left (negative value) or to the right (positive value)
 
 ## Reward
