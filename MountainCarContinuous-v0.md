@@ -6,7 +6,7 @@
 
 Name: MountainCarContinuous-v0  
 Category: Classic Control  
-[Environment Page](https://gym.openai.com/envs/CartPole-v0)  
+[Environment Page](https://gym.openai.com/envs/MountainCarContinuous-v0)  
 [Algorithms Page](https://gym.openai.com/algorithms?groups=classic_control) 
 
 ### Description
@@ -20,7 +20,12 @@ On top of this second hill, the car cannot go further than a position equal to -
 
 ## Source
 
-This environment corresponds to the continuous version of the mountain car environment described in Andrew Moore's PhD thesis.
+This environment corresponds to the continuous version of the mountain car environment described in Andrew Moore's PhD thesis (apart from the reward function).
+
+Such a continuous version has been used in several research papers (TODO: provide a list).
+
+Recently, it has been used to compare DDPG to CMA-ES in this paper:
+http://arxiv.org/abs/1606.09152
 
 ### Environment
 
@@ -63,5 +68,5 @@ Adding a maximum number of steps might be a good idea.
 
 ## Solved Requirements
 
-Get a reward over 90 (not sure this can be done, this value should be tuned).
+Get a reward over 90. This value might be tuned.
 
