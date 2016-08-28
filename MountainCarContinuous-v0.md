@@ -13,7 +13,7 @@ Category: Classic Control
 
 An underpowered car must climb a hill.
 
-Source
+## Source
 
 This environment corresponds to the continuous version of the mountain car environment described in Andrew Moore's PhD thesis.
 
