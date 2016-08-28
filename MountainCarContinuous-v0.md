@@ -5,8 +5,11 @@
 ### Details
 
 Name: MountainCarContinuous-v0
+
 Category: Classic Control
-[Environment Page](https://gym.openai.com/envs/CartPole-v0)  
+
+[Environment Page](https://gym.openai.com/envs/CartPole-v0) 
+
 [Algorithms Page](https://gym.openai.com/algorithms?groups=classic_control)
 
 ### Description
