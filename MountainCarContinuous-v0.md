@@ -36,8 +36,8 @@ Type: Box(2)
 
 Num | Observation  | Min | Max  
 ----|--------------|-----|----   
-0   | Car Position | -1.0| 1.0  
-1   | Car Velocity | -1.0| 1.0  
+0   | Car Position | -1.2| 0.6 
+1   | Car Velocity | -0.07| 0.07
 
 Note that velocity has been constrained to facilitate exploration, but this constraint might be relaxed in a more challenging version.
 
