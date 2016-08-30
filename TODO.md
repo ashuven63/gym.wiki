@@ -12,3 +12,6 @@ Other
 
 More complicated
 1. Ideally, we should have a EpsilonGreedyAgent work in the stateful case. It should maintain an estimate of the values for each action in each state and choose in \epsilon - greedy fashion.
+
+Finally
+* Remove this page when everything is done.
