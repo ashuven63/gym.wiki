@@ -1,6 +1,13 @@
 This PR adds the following to OpenAI Gym
-* multi_arm_bandit environment
-* EpsilonGreedyAgent
+* multi_arm_bandit environment: Parameters which can be configured
+    - non-stationary environment with gaussian sampling for random walk 
+    - Sampling parameters for qstar sampling and reward sampling
+
+* EpsilonGreedyAgent: Parameters which can be configured
+    - Recency Weighing for rewards 
+    - Number of steps and episodes
+    - Optimistic initial value
+    - Epsilon value for the greedy approach
 
 To do now
 * Add reset functionality EpsilonGreedyAgent
