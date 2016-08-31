@@ -9,9 +9,6 @@ This PR adds the following to OpenAI Gym
     - Optimistic initial value
     - Epsilon value for the greedy approach
 
-To do now
-* Add reset functionality EpsilonGreedyAgent
-
 Other
 * Naming conventions
 * Figure out where to put code
